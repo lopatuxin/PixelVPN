@@ -1,18 +1,18 @@
 {
-  "version": "1.7.14",
-  "revision": "7ca535155dc3",
-  "builtAt": "2026-12-01T15:49:42.3098296Z",
+  "version": "1.7.15",
+  "revision": "488145a72460",
+  "builtAt": "2026-12-02T10:23:09.6147382Z",
   "client": {
-    "file": "pixel-1.7.14.msi",
-    "size": 24940544,
-    "sha256": "17e2667d4de7f35892de554abbeec71e688b81d7905512aa355276dd5ef73625",
-    "signature": "fJuDIXdZoly44uUZxDX4aeyBEObuiX8r7xOLOBlOYsfvBS+rebcWxP0O5LqjaIl5D+J6fDLwKir8h5K1QtbuAA=="
+    "file": "pixel-1.7.15.msi",
+    "size": 25022464,
+    "sha256": "a0b0756b0bbef54fde5a74e87d5c8a4213706a8907dbce5704daab286a679be4",
+    "signature": "tvK+cGziMIw5rKD9OulvOnzYVsOC80l5NN9gn3TCvsAKLamlB5MCx18hs6opKAHyJhjdkILWLG+2e8tDGlG8Bw=="
   },
   "server": {
-    "file": "vpn-server-1.7.14.tar.gz",
-    "size": 15306272,
-    "sha256": "9cc8f8f09a81c2b5d2bc5d0bc0b861eebaa6edbd7abb2af210ef8abae580220d",
+    "file": "vpn-server-1.7.15.tar.gz",
+    "size": 15305977,
+    "sha256": "80bd161180ecf401b2dcb2c0274ac72c4a7aa4568e5f62c14f999e96909997e6",
     "requiresConfigSchema": 1,
-    "signature": "40Tp42SrtTACESjYT7r8Xmzcdwude6EO0kzN92vFD0YfVXWHVudSjce7T6oqmnoUg1hyQF/er3yIxreBtRBGAQ=="
+    "signature": "J57cG+Nwx7Mcsr6CQ/xlHpKnX/+3ItECC23u/k1sdzMN8vyI/q/UPmkoNhTkXwmci9OoR7tVwu3nuDeIMteFCA=="
   }
 }
